@@ -1,0 +1,216 @@
+{\rtf1\ansi\ansicpg1252\deff0\nouicompat\deflang1033{\fonttbl{\f0\fnil\fcharset0 Calibri;}{\f1\fnil\fcharset1 Segoe UI Symbol;}{\f2\fnil\fcharset1 Cambria Math;}{\f3\fnil\fcharset0 Cambria Math;}{\f4\fnil\fcharset1 Segoe UI Emoji;}{\f5\fnil\fcharset0 Segoe UI Symbol;}{\f6\fnil\fcharset2 Symbol;}}
+{\*\generator Riched20 10.0.22621}{\*\mmathPr\mmathFont2\mwrapIndent1440 }\viewkind4\uc1 
+\pard\sa200\sl276\slmult1\ul\b\f0\fs22\lang9 RAG-Based Customer Service Chatbot using Gemini (Gen AI)\par
+\ulnone\b0\f1\u-10179?\u-8903?\f0  1. \b Project Overview\par
+\b0 The RAG-Based Customer Service Chatbot is an intelligent conversational system that combines Retrieval-Augmented Generation (RAG) with the power of Google Gemini LLM to deliver accurate, context-aware, and human-like responses.\par
+Unlike traditional chatbots that rely on static FAQs, this system dynamically retrieves relevant information from a knowledge base and generates responses in real time.\par
+\par
+\f1\u-10179?\u-8903?\f0  2\b . Objectives\par
+\b0 Build a scalable and intelligent chatbot for customer support\par
+Enable real-time, context-aware responses using RAG architecture\par
+Reduce dependency on human agents for repetitive queries\par
+Improve customer satisfaction through accurate responses\par
+\f1\u-10179?\u-8903?\f0  3. \b Skills Gained\par
+\b0 Implementation of Retrieval-Augmented Generation (RAG)\par
+Integration of Gemini LLM API\par
+Natural Language Processing (NLP) techniques\par
+Text embedding and similarity search\par
+Vector database management using tools FAISS\par
+Prompt engineering and query optimization\par
+API integration and chatbot UI development (Streamlit)\par
+Model evaluation and performance tuning\par
+\f1\u-10179?\u-8903?\f0  4. \b Domain\par
+\b0 Customer Intelligence\par
+Customer Support Analytics\par
+Customer Relationship Management (CRM)\par
+\f1\u-10179?\u-8903?\f0  5. \b Problem Statement\par
+\b0 Traditional customer service systems often:\par
+Provide slow responses\par
+Lack contextual understanding\par
+Deliver inaccurate or generic answers\par
+This project addresses these issues by building a smart chatbot that:\par
+
+\pard{\pntext\f6\'B7\tab}{\*\pn\pnlvlblt\pnf6\pnindent0{\pntxtb\'B7}}\fi-360\li720\sa200\sl276\slmult1 Understands user intent\par
+{\pntext\f6\'B7\tab}Retrieves relevant information from a knowledge base\par
+{\pntext\f6\'B7\tab}Generates precise and conversational responses using Gemini\par
+
+\pard\sa200\sl276\slmult1\f1\u-10179?\u-8903?\f0  6\b . Business Use Cases\par
+\b0 Customer Support Automation: Handles FAQs and repetitive queries\par
+E-commerce: Order tracking, returns, product search\par
+Banking & Finance: Account queries, loan info, card issues\par
+Travel Industry: Ticket booking, refunds, schedules\par
+IT Helpdesk: Internal technical support using documentation\par
+\f1\u-10179?\u-8903?\f0  7. \b System Architecture & Approach\par
+Data Collection:\par
+\b0 Sources:\par
+FAQs\par
+Customer chat logs\par
+Product manuals\par
+Support documentation\par
+\b  Data Preprocessing:\b0\par
+Remove noise (HTML tags, special characters)\par
+Normalize text\par
+Tokenization and stopword removal\par
+Split documents into smaller chunks\par
+\b Embedding Generation:\b0\par
+Convert text into vector embeddings using:\par
+text-embedding\par
+sentence-transformers\par
+\b Vector Database Creation:\b0\par
+Store embeddings in:\par
+FAISS (local, fast)\par
+\b  Query Processing:\par
+\b0 Convert user query \f2\u8594?\f0  embedding\par
+Perform similarity search\par
+Retrieve top relevant documents\par
+\b  Response Generation:\par
+\b0 Combine:\par
+User query\par
+Retrieved context\par
+Send to Gemini LLM\par
+Generate final response\par
+\b Frontend Development:\par
+\b0 Build chatbot UI using:\par
+Streamlit\par
+\b Evaluation:\b0\par
+Test chatbot performance using defined metrics\par
+\f1\u-10179?\u-8903?\f0  8\b . Workflow Diagram \par
+\b0 User Query\par
+     \f2\u8595?\f0\par
+Convert to Embedding\par
+     \f2\u8595?\f0\par
+Vector Search (FAISS )\par
+     \f2\u8595?\f0\par
+Retrieve Relevant Context\par
+     \f2\u8595?\f0\par
+Gemini LLM\par
+     \f2\u8595?\f0\par
+Generated Response\par
+     \f2\u8595?\f0\par
+Chatbot UI (Streamlit / Flask)\par
+\f1\u-10179?\u-8903?\f0  9. \b Technical Stack\par
+\b0 LLM: Gemini\par
+Embedding Models:  Gemini embeddings\par
+Vector DB: FAISS / Pinecone / ChromaDB\par
+Backend: Python\par
+Frontend: Streamlit\par
+\f1\u-10179?\u-8903?\f0  10. \b Future Enhancements\par
+\b0 Multi-language support\par
+Voice-based chatbot integration\par
+Continuous learning from user feedback\par
+Integration with CRM systems\par
+Advanced ranking and reranking models\par
+\b Conclusion:\par
+\b0 This project demonstrates how RAG + Gemini LLM can transform customer service by delivering fast, accurate, and context-aware responses, making it highly suitable for real-world business applications.\par
+\par
+\par
+\ul\b Customer\f3  \f0 Complaint\f3  \f0 Severity\f3  \f0 Classification\f3  (\f0 Low\f3  / \f0 Medium\f3  / \f0 High\f3  \f0 Priority\par
+\ulnone\b0\f1\u-10179?\u-8903?\f3  \f0 1\f3 . \b\f0 Project\f3  \f0 Overview:\b0\par
+The\f3  \f0 Customer\f3  \f0 Complaint\f3  \f0 Severity\f3  \f0 Classification\f3  \f0 project\f3  \f0 focuses\f3  \f0 on\f3  \f0 building\f3  \f0 an\f3  \f0 NLP\f3 -\f0 based\f3  \f0 classification\f3  \f0 system\f3  \f0 that\f3  \f0 automatically\f3  \f0 categorizes\f3  \f0 customer\f3  \f0 complaints\f3  \f0 into\f3 :\f0\par
+\f1\u-10179?\u-8908?\f3  \f0 High\f3  \f0 Priority\par
+\f4\u-10179?\u-8223?\f3  \f0 Medium\f3  \f0 Priority\par
+\f4\u-10179?\u-8222?\f3  \f0 Low\f3  \f0 Priority\par
+The\f3  \f0 system\f3  \f0 helps\f3  \f0 organizations\f3  \f0 prioritize\f3  \f0 critical\f3  \f0 issues\f3 , \f0 reduce\f3  \f0 response\f3  \f0 time\f3 , \f0 and\f3  \f0 improve\f3  \f0 overall\f3  \f0 customer\f3  \f0 satisfaction\f3 .\f0\par
+\par
+\f1\u-10179?\u-8903?\f3  \f0 2\b\f3 . \f0 Objectives:\par
+\b0 Automatically\f3  \f0 classify\f3  \f0 customer\f3  \f0 complaints\f3  \f0 based\f3  \f0 on\f3  \f0 severity\par
+Enable\f3  \f0 faster\f3  \f0 response\f3  \f0 to\f3  \f0 high\f3 -\f0 priority\f3  \f0 issues\par
+Compare\f3  \f0 Machine\f3  \f0 Learning\f3  \f0 vs\f3  \f0 Deep\f3  \f0 Learning\f3  \f0 approaches\par
+Extract\f3  \f0 actionable\f3  \f0 insights\f3  \f0 from\f3  \f0 customer\f3  \f0 text\f3  \f0 data\par
+\f1\u-10179?\u-8903?\f3  \b\f0 3\f3 . \f0 Skills\f3  \f0 Gained:\b0\par
+Text\f3  \f0 preprocessing\f3  (\f0 cleaning\f3 , \f0 tokenization\f3 , \f0 lemmatization\f3 )\f0\par
+Feature\f3  \f0 extraction\f3  \f0 using\f3 :\f0\par
+TF\f3 -\f0 IDF\par
+Bag\f3  \f0 of\f3  \f0 Words\par
+CountVectorizer\par
+Word\f3  \f0 embeddings\f3  \f0\par
+Feature\f3  \f0 importance\f3  \f0 analysis\f3  \f0 using\f3  \f0 RandomForest\par
+Model\f3  \f0 building\f3  \f0\par
+Evaluation\f3  \f0 metrics\par
+Understanding\f3  \f0 business\f3 -\f0 driven\f3  \f0 NLP\f3  \f0 applications\par
+\f1\u-10179?\u-8903?\f3  \b\f0 4\f3 . \f0 Domain:\b0\par
+Customer\f3  \f0 Intelligence\par
+Customer\f3  \f0 Support\f3  \f0 Analytics\par
+Customer\f3  \f0 Relationship\f3  \f0 Management\f3  (\f0 CRM\f3 )\f0\par
+\f1\u-10179?\u-8903?\f3  \b\f0 5\f3 . \f0 Problem\f3  \f0 Statement:\par
+\b0 Organizations\f3  \f0 receive\f3  \f0 thousands\f3  \f0 of\f3  \f0 customer\f3  \f0 complaints\f3  \f0 daily\f3 , \f0 but\f3 :\f0\par
+Critical\f3  \f0 issues\f3  (\f0 fraud\f3 , \f0 payment\f3  \f0 failures\f3 ) \f0 require\f3  \f0 immediate\f3  \f0 attention\par
+Manual\f3  \f0 prioritization\f3  \f0 is\f3  \f0 inefficient\f3  \f0 and\f3  \f0 error\f3 -\f0 prone\par
+This\f3  \f0 project\f3  \f0 solves\f3  \f0 the\f3  \f0 problem\f3  \f0 by\f3  \f0 building\f3  \f0 an\f3  \f0 automated\f3  \f0 severity\f3  \f0 classification\f3  \f0 system\f3  \f0 that\f3  \f0 ensures\f3  \f0 timely\f3  \f0 response\f3  \f0 to\f3  \f0 critical\f3  \f0 issues\f3 .\f0\par
+\f1\u-10179?\u-8903?\f3  \b\f0 6\f3 . \f0 Business\f3  \f0 Use\f3  \f0 Cases:\b0\par
+Customer\f3  \f0 Support\f3  \f0 Centers\f3  \f2\u8594?\f3  \f0 Auto\f3 -\f0 prioritize\f3  \f0 support\f3  \f0 tickets\par
+Banking\f3  & \f0 Finance\f3  \f2\u8594?\f3  \f0 Detect\f3  \f0 fraud\f3 -\f0 related\f3  \f0 complaints\par
+E\f3 -\f0 commerce\f3  \f2\u8594?\f3  \f0 Identify\f3  \f0 delivery\f3 /\f0 payment\f3  \f0 failures\par
+Telecom\f3  \f2\u8594?\f3  \f0 Detect\f3  \f0 outages\f3  \f0 affecting\f3  \f0 multiple\f3  \f0 users\par
+Insurance\f3  \f2\u8594?\f3  \f0 Prioritize\f3  \f0 claim\f3 -\f0 related\f3  \f0 complaints\par
+\f1\u-10179?\u-8903?\f3  \f0 7\b\f3 . \f0 System\f3  \f0 Architecture\f3  & \f0 Approach:\b0\par
+\f3   \f0 Dataset\f3  \f0 Collection:\par
+Customer\f3  \f0 complaints\f3  \f0 datasets\par
+Support\f3  \f0 chat\f3  \f0 logs\par
+Labels\f3 :\f0  High\f3  / \f0 Medium\f3  / \f0 Low\par
+Data\f3  \f0 Preprocessing:\par
+Lowercase\f3  \f0 conversion\par
+Removal\f3  \f0 of\f3  \f0 punctuation\f3  \f0 and\f3  \f0 special\f3  \f0 characters\par
+Stopword\f3  \f0 removal\par
+Tokenization\par
+Lemmatization\f3  \f0\par
+Feature\f3  \f0 Extraction\par
+\b Feature\f3  \f0 Engineering:\b0\par
+Use\f3  \f0 RandomForest\f3  \f0 to\f3 :\f0\par
+Rank\f3  \f0 important\f3  \f0 features\par
+Select\f3  \f0 top\f3  \f0 contributing\f3  \f0 features\par
+Improves\f3  \f0 model\f3  \f0 accuracy\f3  \f0 and\f3  \f0 reduces\f3  \f0 dimensionality\par
+\b Model\f3  \f0 Building:\par
+\b0\f3  \f0 Machine\f3  \f0 Learning\f3  \f0 Models\f3 :\f0\par
+Logistic\f3  \f0 Regression\par
+Random\f3  \f0 Forest\par
+Support\f3  \f0 Vector\f3  \f0 Machine\f3  (\f0 SVM\f3 )\f0\par
+XGBoost\par
+\f3  \f0 Deep\f3  \f0 Learning\f3  \f0 Model\f3 :\f0\par
+LSTM\f3  (\f0 Long\f3  \f0 Short\f3 -\f0 Term\f3  \f0 Memory\f3 )\f0\par
+Uses\f3  \f0 word\f3  \f0 embeddings\f3  \f0 for\f3  \f0 semantic\f3  \f0 understanding\par
+\f3  \f0 Model\f3  \f0 Evaluation\par
+\b Deployment\f3  :\b0\f0\par
+Streamlit\par
+User\f3  \f0 enters\f3  \f0 complaint\f3  \f2\u8594?\f3  \f0 Model\f3  \f0 predicts\f3  \f0 priority\par
+\b Workflow\f3  \f0 Diagram\f3  :\b0\f0\par
+Customer\f3  \f0 Complaint\par
+\f3         \f2\u8595?\f0\par
+Text\f3  \f0 Preprocessing\par
+\f3         \f2\u8595?\f0\par
+Feature\f3  \f0 Extraction\f3  \f0\par
+\f3         \f2\u8595?\f0\par
+Model\f3  \f0 Prediction\f3  \f0\par
+\f3         \f2\u8595?\f0\par
+Priority\f3  \f0 Classification\f3  (\f0 Low\f3  / \f0 Medium\f3  / \f0 High\f3 )\f0\par
+\f3         \f2\u8595?\f0\par
+Streamlit\par
+\b 9\f3 . \f0 Results:\b0\par
+Build\f3  \f0 a\f3  \f0 working\f3  \f0 complaint\f3  \f0 classification\f3  \f0 system\par
+Identify\f3  \f0 important\f3  \f0 keywords\f3  \f0 influencing\f3  \f0 severity\par
+Compare\f3  \f0 ML\f3  \f0 vs\f3  \f0 Deep\f3  \f0 Learning\f3  \f0 performance\par
+Improve\f3  \f0 decision\f3 -\f0 making\f3  \f0 in\f3  \f0 customer\f3  \f0 support\f3  \f0 systems\par
+\f3  \f0 10\f3 . \b\f0 Technical\f3  \f0 Stack:\b0\par
+Language\f3 : \f0 Python\par
+Libraries\f3 :\f0\par
+Scikit\f3 -\f0 learn\par
+TensorFlow\f3  / \f0 Keras\par
+\f3  \f0 NLTK\par
+Visualization\f3 :\f0\par
+Matplotlib\f3  / \f0 Seaborn\par
+Deployment\f3 :\f0\par
+Streamlit\par
+\b\f5\lang3081 11.\f3  \f0 Future\f3  \f0 Enhancements:\b0\par
+Multi\f3 -\f0 language\f3  \f0 complaint\f3  \f0 classification\par
+Real\f3 -\f0 time\f3  \f0 streaming\f3  \f0 data\f3  \f0 integration\par
+\b Conclusion:\par
+\b0 This\f3  \f0 project\f3  \f0 demonstrates\f3  \f0 how\f3  \f0 NLP\f3  \f0 can\f3  \f0 be\f3  \f0 used\f3  \f0 to\f3  \f0 transform\f3  \f0 raw\f3  \f0 customer\f3  \f0 complaints\f3  \f0 into\f3  \f0 actionable\f3  \f0 insights\f3 , \f0 enabling\f3  \f0 organizations\f3  \f0 to\f3 :\f0\par
+
+\pard{\pntext\f6\'B7\tab}{\*\pn\pnlvlblt\pnf6\pnindent0{\pntxtb\'B7}}\fi-360\li720\sa200\sl276\slmult1 Respond\f3  \f0 faster\f3  \f0 to\f3  \f0 critical\f3  \f0 issues\par
+{\pntext\f6\'B7\tab}Improve\f3  \f0 operational\f3  \f0 efficiency\par
+{\pntext\f6\'B7\tab}Enhance\f3  \f0 customer\f3  \f0 satisfaction\par
+
+\pard\sa200\sl276\slmult1\par
+\lang9\par
+}
+ 
